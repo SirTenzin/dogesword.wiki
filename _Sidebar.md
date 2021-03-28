@@ -1,7 +1,7 @@
 # Home
 
-## [Home](https://github.com/SirTenzin/dogesword/wiki/)
+### [Home](https://github.com/SirTenzin/dogesword/wiki/)
 
 # Setup 
 
-## [Tokens](https://github.com/SirTenzin/dogesword/wiki/Setup---Tokens)
+### [Tokens](https://github.com/SirTenzin/dogesword/wiki/Setup---Tokens)
