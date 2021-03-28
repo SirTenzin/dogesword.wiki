@@ -1,3 +1,3 @@
-# Made by SirTenzin, with help from his friends
+Made by SirTenzin, with help from his friends
 
-## [npm](https://npm.im/dogesowrd)
+[[npm](https://npm.im/dogeword)] [[github](https://github.com/SirTenzin/dogesword)] [[donate](https://cash.app/$SirTenzinBTC)]
