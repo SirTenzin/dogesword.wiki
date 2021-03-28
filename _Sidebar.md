@@ -1,7 +1,7 @@
 # Home
 
 ### [Home](https://github.com/SirTenzin/dogesword/wiki/)
-### [To Do](To Do)
+### [To Do](To-Do)
 
 # Setup 
 
