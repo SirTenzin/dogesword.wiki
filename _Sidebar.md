@@ -1,5 +1,5 @@
-[Home](https://github.com/SirTenzin/dogesword/wiki)
+# [Home](https://github.com/SirTenzin/dogesword/wiki)
 
 ***
 
-[Messages](https://github.com/SirTenzin/dogesword/wiki/Messages)
+# [Messages](https://github.com/SirTenzin/dogesword/wiki/Messages)
