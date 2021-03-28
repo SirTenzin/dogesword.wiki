@@ -8,4 +8,4 @@
 
 # Classes
 
-### [Messages](Messages)
+### [Messages, Rooms and Users](Messages, Rooms and Users)
