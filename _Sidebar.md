@@ -6,7 +6,7 @@
 # Setup 
 
 ### [Tokens](https://github.com/SirTenzin/dogesword/wiki/Setup---Tokens)
-### [Creating a Client](Creating-a-client)
+### [Creating a Client](Setup---Creating-a-client)
 
 # Classes
 
