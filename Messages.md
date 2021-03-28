@@ -1,5 +1,3 @@
-# Messages
-
 DogeHouse consists of 3 main objects, Rooms, Users and Messages. You can find a Message object in a "message" event. Here is a simple Message Object:
 
 **Note: Moderation capabilities aren't ready as of [28.03.21]. Message#peoplePreviewList is yet to instance Users**
