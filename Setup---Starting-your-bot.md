@@ -9,7 +9,7 @@ client.on("addRoom", (room) => {
     if(room.name == "tenzin is cute") { room.join(); }
 });
 
-client.login(process.env.DH_TOKEN, process.env.DH.REFRESH_TOKEN);
+client.login(process.env.DH_TOKEN, process.env.DH_REFRESH_TOKEN);
 ```
 
 To run your bot, simple open cmd/bash/terminal and type:
